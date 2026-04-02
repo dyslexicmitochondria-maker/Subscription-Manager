@@ -99,9 +99,11 @@ struct ContentView: View {
 
                 Spacer()
 
-                Text(totalMonthlyCost, format: .currency(code: "USD"))
+                Text(totalMonthlyCost, format: .number.precision(.fractionLength(2)))
                     .font(.title3)
                     .fontWeight(.semibold)
+                    .monospacedDigit()
+                    .frame(width: 110, alignment: .trailing)
             }
         }
         .padding()
